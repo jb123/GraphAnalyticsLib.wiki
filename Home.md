@@ -12,3 +12,5 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 * Packaging of the library
 * Performing performance benchmarks
 * Adding other algorithms
+* Adding bulk loading of data
+* Adding more statistical measures
