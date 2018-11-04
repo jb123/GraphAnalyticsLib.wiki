@@ -6,7 +6,7 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 * Can be used in React and React Native thus allowing graphs and graph analytics on mobile platforms,IoT as well as browsers or Node.js based frameworks.
 
 ## In Progress
-* Library is still in progress
+* Library is still in progress - need to generalize "cost" attributes for relationships
 * Better formatting
 * Adding support for NPM
 * Packaging of the library
