@@ -85,25 +85,23 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 
 ### Graph Creation in NPM environment
 
-let graphanalyticslib = require("graphanalyticslib").graphanalyticslib
+    let graphanalyticslib = require("graphanalyticslib").graphanalyticslib
 
-let Node = graphanalyticslib.Node;
-let Relationship = graphanalyticslib.Relationship;
-let Graph = graphanalyticslib.Graph;
-let a = new Node("A");
-let b = new Node("B");
-let gr = new Graph("SchoolToHome");
-let r = new Relationship(1,"A","B","road",{"cost":5});
-gr.addNode(a);
-gr.addNode(b);
-gr.addRelationship(r);
+    let Node = graphanalyticslib.Node;
+    let Relationship = graphanalyticslib.Relationship;
+    let Graph = graphanalyticslib.Graph;
+    let a = new Node("A");
+    let b = new Node("B");
+    let gr = new Graph("SchoolToHome");
+    let r = new Relationship(1,"A","B","road",{"cost":5});
+    gr.addNode(a);
+    gr.addNode(b);
+    gr.addRelationship(r);
 
 ## In Progress
 * Library is still in progress - need to generalize "cost" attributes for relationships
 * Increasing efficiency / optimization by parallel computing of algorithms
 * Better formatting
-* Adding support for NPM
-* Packaging of the library
 * Performing performance benchmarks
 * Adding other algorithms
 * Adding bulk loading of data
