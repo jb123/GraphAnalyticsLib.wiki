@@ -85,7 +85,7 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
       console.log(GraphAnalyticsLib.shortestPathToAllNodes(gr, "H","cost"));
       console.log(GraphAnalyticsLib.shortestPathToDestinationNode(gr, "H","S","cost"));
 
-### Graph Creation in NPM environment
+### Graph Creation in Node.js environment
 
     let graphanalyticslib = require("graphanalyticslib").graphanalyticslib
 
