@@ -7,7 +7,7 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 
 ## Basic Example
 
-### Graph Creation
+### Graph Creation in browser
 
         let a = new Node("A");
         let b = new Node("B");
@@ -18,7 +18,7 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
         let h = new Node("H");
         let s = new Node("S");
        
-        let gr = new Graph("F");
+        let gr = new Graph("SchoolToHome");
 
         gr.addNode(a);
         gr.addNode(b);
@@ -83,6 +83,20 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
       console.log(GraphAnalyticsLib.inBetweenCentrality("H",gr,"cost"));
       console.log(GraphAnalyticsLib.eccentricityMeasure("H",gr,"cost"));
 
+### Graph Creation in NPM environment
+
+let graphanalyticslib = require("graphanalyticslib").graphanalyticslib
+
+let Node = graphanalyticslib.Node;
+let Relationship = graphanalyticslib.Relationship;
+let Graph = graphanalyticslib.Graph;
+let a = new Node("A");
+let b = new Node("B");
+let gr = new Graph("SchoolToHome");
+let r = new Relationship(1,"A","B","road",{"cost":5});
+gr.addNode(a);
+gr.addNode(b);
+gr.addRelationship(r);
 
 ## In Progress
 * Library is still in progress - need to generalize "cost" attributes for relationships
