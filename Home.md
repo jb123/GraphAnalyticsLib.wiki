@@ -78,12 +78,13 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 
 ### Performing Analytic Algorithms on the created graph
 
-      console.log(GraphAnalyticsLib.shortestPathToDestinationNode(gr,"H","S","cost"));
-      console.log(GraphAnalyticsLib.closenessCentralityMeasure("H",gr,"cost"));
-      console.log(GraphAnalyticsLib.inBetweenCentrality("H",gr,"cost"));
-      console.log(GraphAnalyticsLib.eccentricityMeasure("H",gr,"cost"));
-      console.log(GraphAnalyticsLib.shortestPathToAllNodes(gr, "H","cost"));
-      console.log(GraphAnalyticsLib.shortestPathToDestinationNode(gr, "H","S","cost"));
+     GraphAnalyticsLib.printGraph(gr);
+        console.log(GraphAnalyticsLib.degreeCentrality(gr,"road"));
+        console.log(GraphAnalyticsLib.shortestPathToAllNodes(gr,"H","road","cost"));
+        console.log(GraphAnalyticsLib.shortestPathToDestinationNode(gr,"H","S","road","cost"));
+        console.log(GraphAnalyticsLib.closenessCentralityMeasure("H",gr,"road","cost"));
+        console.log(GraphAnalyticsLib.inBetweenCentrality("H",gr,"road","cost"));
+        console.log(GraphAnalyticsLib.eccentricityMeasure("H",gr,"road","cost"));
 
 ### Graph Creation in Node.js environment
 
