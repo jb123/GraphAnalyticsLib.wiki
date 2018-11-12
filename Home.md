@@ -105,7 +105,6 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
     gr.addRelationship(r);
 
 ## In Progress
-* Library is still in progress - need to generalize "cost" attributes for relationships
 * Increasing efficiency / optimization by parallel computing of algorithms
 * Better formatting
 * Performing performance benchmarks
