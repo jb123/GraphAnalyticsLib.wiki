@@ -4,8 +4,8 @@ First ever - A Graph Analytics Library providing the user with an In-Memory Grap
 ## Features
 * Can be used anywhere Javascript can be executed
 * Can be used in React and React Native thus allowing graphs and graph analytics on mobile platforms,IoT as well as browsers or Node.js based frameworks.
-* Supports creation and analytics on Multi-graphs
-* Allows creation,storing, managing,processing and analyzing graphs using only JS without external dependencies.
+* Supports Multi-graphs
+* Allows creation,storing, managing,processing and analyzing graphs/multi-graphs using only JS without external dependencies.
 * Provides in-built Graph Analytical Algorithms to process and analyze graphs.
 * Graph Analytics Algorithms use JavaScript's parallel computing capabilities for optimized execution and faster results(In progress)
 
