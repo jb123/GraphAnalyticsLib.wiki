@@ -12,50 +12,41 @@ First ever - A Graph Analytics Library providing the user with an In-Memory Grap
 ## Basic Example
 
 ### Graph Creation in browser
-
-        let a = new Node("A");
-        let b = new Node("B");
-        let c = new Node("C");
-        let d = new Node("D");
-        let e = new Node("E");
-        let f = new Node("F");
-        let h = new Node("H");
-        let s = new Node("S");
        
         let gr = new Graph("SchoolToHome");
 
-        gr.addNode(a);
-        gr.addNode(b);
-        gr.addNode(c);
-        gr.addNode(d);
-        gr.addNode(e);
-        gr.addNode(f);
-        gr.addNode(h);
-        gr.addNode(s);
+        gr.addNode("A");
+        gr.addNode("B");
+        gr.addNode("C");
+        gr.addNode("D");
+        gr.addNode("E");
+        gr.addNode("F");
+        gr.addNode("H");
+        gr.addNode("S");
     
         
         let rel1 = new Relationship(1,"H","C","road",{"cost":5});
-        let rel2 = new Relationship(1,"C","H","road",{"cost":5});
-        let rel3 = new Relationship(1,"H","A","road",{"cost": 3});
-        let rel4 = new Relationship(1,"A","H","road",{"cost":3});
-        let rel5 = new Relationship(1,"H","B","road",{"cost":2});
-        let rel6 = new Relationship(1,"B","H","road",{"cost":2});
-        let rel7 = new Relationship(1,"A","D","road",{"cost":3});
-        let rel8 = new Relationship(1,"D","A","road",{"cost":3});
-        let rel9 = new Relationship(1,"B","E","road",{"cost":6});
-        let rel10 = new Relationship(1,"E","B","road",{"cost":6});
-        let rel11 = new Relationship(1,"B","D","road",{"cost":1});
-        let rel12 = new Relationship(1,"D","B","road",{"cost":1});
-        let rel13 = new Relationship(1,"D","F","road",{"cost":4});
-        let rel14 = new Relationship(1,"F","D","road",{"cost":4});
-        let rel15 = new Relationship(1,"E","F","road",{"cost":1});
-        let rel16 = new Relationship(1,"F","E","road",{"cost":1});
-        let rel17 = new Relationship(1,"E","S","road",{"cost":4});
-        let rel18 = new Relationship(1,"S","E","road",{"cost":4});
-        let rel19 = new Relationship(1,"S","F","road",{"cost":2});
-        let rel20 = new Relationship(1,"F","S","road",{"cost":2});
-        let rel21 = new Relationship(1,"C","E","road",{"cost":2});
-        let rel22 = new Relationship(1,"E","C","road",{"cost":2});
+        let rel2 = new Relationship(2,"C","H","road",{"cost":5});
+        let rel3 = new Relationship(3,"H","A","road",{"cost": 3});
+        let rel4 = new Relationship(4,"A","H","road",{"cost":3});
+        let rel5 = new Relationship(5,"H","B","road",{"cost":2});
+        let rel6 = new Relationship(6,"B","H","road",{"cost":2});
+        let rel7 = new Relationship(7,"A","D","road",{"cost":3});
+        let rel8 = new Relationship(8,"D","A","road",{"cost":3});
+        let rel9 = new Relationship(9,"B","E","road",{"cost":6});
+        let rel10 = new Relationship(10,"E","B","road",{"cost":6});
+        let rel11 = new Relationship(11,"B","D","road",{"cost":1});
+        let rel12 = new Relationship(12,"D","B","road",{"cost":1});
+        let rel13 = new Relationship(13,"D","F","road",{"cost":4});
+        let rel14 = new Relationship(14,"F","D","road",{"cost":4});
+        let rel15 = new Relationship(15,"E","F","road",{"cost":1});
+        let rel16 = new Relationship(16,"F","E","road",{"cost":1});
+        let rel17 = new Relationship(17,"E","S","road",{"cost":4});
+        let rel18 = new Relationship(18,"S","E","road",{"cost":4});
+        let rel19 = new Relationship(19,"S","F","road",{"cost":2});
+        let rel20 = new Relationship(20,"F","S","road",{"cost":2});
+        let rel21 = new Relationship(21,"C","E","road",{"cost":2});
+        let rel22 = new Relationship(22,"E","C","road",{"cost":2});
 
         gr.addRelationship(rel1);
         gr.addRelationship(rel2);
@@ -101,8 +92,8 @@ First ever - A Graph Analytics Library providing the user with an In-Memory Grap
     let b = new Node("B");
     let gr = new Graph("SchoolToHome");
     let r = new Relationship(1,"A","B","road",{"cost":5});
-    gr.addNode(a);
-    gr.addNode(b);
+    gr.addNode("A");
+    gr.addNode("B");
     gr.addRelationship(r);
 
 ## In Progress
