@@ -1,12 +1,13 @@
 # GraphAnalyticsLib
-First ever - A Graph Anlaytics Library providing the user with an in-memory graph and graph analytics algorithms, purely written in Javascript without any external dependencies.
+First ever - A Graph Analytics Library providing the user with an In-Memory Graph and Graph Analytics Algorithms for analysis, purely written in Javascript, using Javascript's parallel computing capabilities, without any external dependencies.
 
-## Usage
-* Can be used anywhere javascript can be executed
+## Features
+* Can be used anywhere Javascript can be executed
 * Can be used in React and React Native thus allowing graphs and graph analytics on mobile platforms,IoT as well as browsers or Node.js based frameworks.
-* Supports multigraphs
+* Supports creation and analytics on Multi-graphs
 * Allows creation,storing, managing,processing and analyzing graphs using only JS without external dependencies.
-* Provides in-built graph analytical algorithms to process and analyze graphs
+* Provides in-built Graph Analytical Algorithms to process and analyze graphs.
+* Graph Analytics Algorithms use JavaScript's parallel computing capabilities for optimized execution and faster results(In progress)
 
 ## Basic Example
 
@@ -106,7 +107,6 @@ First ever - A Graph Anlaytics Library providing the user with an in-memory grap
 
 ## In Progress
 * Increasing efficiency / optimization by parallel computing of algorithms
-* Better formatting
 * Performing performance benchmarks
 * Adding other algorithms
 * Adding bulk loading of data
